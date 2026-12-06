@@ -150,5 +150,9 @@ The rest of the illustrated steps are in this folder as `diy-guide-p03.jpg` thro
 
 ## 5. Installed
 
-**TODO:** A working note records that the driveway sign was installed on 28 Oct 2026, but this workspace has no photograph of the finished sign standing at the lodge. The images in stage 4 are drawings, a DIY guide, and a design mockup only. A field photo can go here when one is available.
+The smaller companion sign was installed on 26 Oct 2026, and the main sign on 28 Oct 2026, in a log-rail frame on posts with solar post caps. Opie coordinated the work from start to finish; Art did the artwork, and Kit the engineering and installation guide, with Thom approving at each gate.
+
+![Installed driveway sign, property ID omitted](installed-sign.jpg)
+
+*The finished main sign in its log-rail frame, with solar post caps. Property-identification plaque omitted.*
 

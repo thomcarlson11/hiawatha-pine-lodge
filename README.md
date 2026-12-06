@@ -42,7 +42,7 @@ The inquiry forms will not actually submit unless the site is served by Netlify 
 
 ## Sign and badge design
 
-Opie, the COO bot, coordinated the lodge sign project from start to finish. Art designed the circular badge (summer and winter) and the 40×24 inch driveway sign; Kit specified the cedar post frame, solar caps, and installation guide; and Thom approved at each gate. A five-stage case study — concept, creation, procurement, installation instructions, and a placeholder for a photo of the installed sign — is in [design/hpl-sign/](design/hpl-sign/README.md).
+Opie, the COO bot, coordinated the lodge sign project from start to finish. Art designed the circular badge (summer and winter) and the 40×24 inch driveway sign; Kit specified the cedar post frame, solar caps, and installation guide; and Thom approved at each gate. A five-stage case study — concept, creation, procurement, installation instructions, and a photo of the installed sign — is in [design/hpl-sign/](design/hpl-sign/README.md).
 
 The property-identification plaque that appears on the physical driveway sign is omitted from the public images in that folder.
 
