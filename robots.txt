@@ -1,0 +1,3 @@
+# The public pages also include a noindex, nofollow meta tag until go-live.
+User-agent: *
+Disallow: /
